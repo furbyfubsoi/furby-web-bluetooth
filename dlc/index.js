@@ -22,10 +22,10 @@
         ]
     },
     {
-        "file": "chilli.dlc", 
-        "title": "Chilli",
+        "file": "tu012760.dlc", 
+        "title": "dlc for furby connect World",
         "buttons": [
-            { "title": "Chilli ", "action": [75,0,4,4] }
+            { "title": "what are u doing here?", "action": [75,0,0,0] }
         ]
     }
 ]
